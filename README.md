@@ -62,7 +62,7 @@ Or in your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  jodija_repository: ^1.7.2
+  jodija_repository: ^1.7.3
 ```
 
 ---

@@ -41,7 +41,7 @@ class HttpClient {
       _client.interceptors.add(PrettyDioLogger(
         requestHeader: true,
         requestBody: true,
-        responseBody: false,
+        responseBody: true,
       ));
     }
     var headderAuth = HttpHeader();

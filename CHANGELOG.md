@@ -1,3 +1,7 @@
+## 1.7.3
+
+* Enabled `responseBody: true` in `PrettyDioLogger` inside `HttpClient` (in debug mode) for full HTTP response body logging.
+
 ## 1.7.2
 
 * Rewrote `README.md` and `README.ar.md` with clear architecture diagrams, end-to-end Dart usage examples (Models, REST CRUD, Dio `HttpClient`, Firestore, Authentication), and direct GitHub documentation links compatible with `pub.dev`.

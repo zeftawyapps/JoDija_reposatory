@@ -34,7 +34,7 @@ flutter pub add jodija_repository
 
 ```yaml
 dependencies:
-  jodija_repository: ^1.7.2
+  jodija_repository: ^1.7.3
 ```
 
 ---
